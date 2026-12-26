@@ -97,6 +97,4 @@ UI built with [egui](https://github.com/emilk/egui), using the [SN Pro](https://
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE): free to use, change and share for any **noncommercial** purpose. You may not sell RingLink or use it commercially. Anyone who shares it or a changed version must include the license and this notice:
-
-> Required Notice: Copyright (c) 2026 djpek (https://github.com/djpek/RingLink)
+[Apache License 2.0](LICENSE): free to use, change and share, including commercially. If you share RingLink or something based on it, keep the license and the [NOTICE](NOTICE) file, which credits Dj vrYT, and say which files you changed.

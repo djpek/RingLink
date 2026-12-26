@@ -2,7 +2,9 @@
 name = "ringlink"
 version = "5.0.0"
 edition = "2021"
-license-file = "LICENSE"
+license = "Apache-2.0"
+authors = ["Dj vrYT"]
+repository = "https://github.com/djpek/RingLink"
 description = "Proximity voice chat for Le Mans Ultimate and BeamNG.drive"
 
 [dependencies]
